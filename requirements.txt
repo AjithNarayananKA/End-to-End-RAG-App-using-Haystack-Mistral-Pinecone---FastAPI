@@ -1,0 +1,11 @@
+pinecone-haystack
+haystack-ai
+fastapi
+uvicorn
+python-dotenv
+pathlib
+pypdf
+nltk
+sentence-transformers
+python-multipart
+-e .

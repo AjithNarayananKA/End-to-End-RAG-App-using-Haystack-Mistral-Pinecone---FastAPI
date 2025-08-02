@@ -1,0 +1,11 @@
+README.md
+setup.py
+QA_System/__init__.py
+QA_System/ingestion.py
+QA_System/retrieval&generation.py
+QA_System/utils.py
+QA_System_App.egg-info/PKG-INFO
+QA_System_App.egg-info/SOURCES.txt
+QA_System_App.egg-info/dependency_links.txt
+QA_System_App.egg-info/requires.txt
+QA_System_App.egg-info/top_level.txt
